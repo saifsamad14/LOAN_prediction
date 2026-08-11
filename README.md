@@ -10,10 +10,6 @@ The application supports both **single customer predictions (JSON input)** and *
 
 > **https://github.com/saifsamad14/LOAN_prediction/blob/main/Image.png**
 
-<p align="center">
-  <img src="images/app-preview.png" alt="Loan Eligibility Predictor" width="900"/>
-</p>
-
 ---
 
 # 🚀 Features
